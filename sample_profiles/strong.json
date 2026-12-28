@@ -1,0 +1,36 @@
+{
+  "industry": "DevOps",
+  "profile": {
+    "name": "Meera",
+    "headline": "DevOps Engineer | Docker, Kubernetes, Terraform and CI/CD automation",
+    "summary": "I automate reliable software delivery and measure every release. I automate reliable software delivery and measure every release. I automate reliable software delivery and measure every release. I automate reliable software delivery and measure every release. I automate reliable software delivery and measure every release. I automate reliable software delivery and measure every release. I automate reliable software delivery and measure every release. I automate reliable software delivery and measure every release. I automate reliable software delivery and measure every release. I automate reliable software delivery and measure every release. I automate reliable software delivery and measure every release. I automate reliable software delivery and measure every release.",
+    "skills": [
+      "ci/cd",
+      "jenkins",
+      "git",
+      "ansible",
+      "terraform",
+      "monitoring",
+      "logging",
+      "docker",
+      "kubernetes",
+      "linux"
+    ],
+    "experience": [
+      {
+        "title": "DevOps Engineer",
+        "description": "Improved ci/cd, jenkins, git, ansible, terraform, monitoring, logging, docker and kubernetes by 40%"
+      },
+      {
+        "title": "DevOps Engineer",
+        "description": "Improved ci/cd, jenkins, git, ansible, terraform, monitoring, logging, docker and kubernetes by 40%"
+      }
+    ],
+    "education": [
+      "BE IT"
+    ],
+    "certifications": [
+      "CKA"
+    ]
+  }
+}

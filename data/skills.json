@@ -1,0 +1,248 @@
+{
+  "artificial intelligence": {
+    "category": "technical",
+    "aliases": [
+      "ai"
+    ]
+  },
+  "machine learning": {
+    "category": "technical",
+    "aliases": [
+      "ml"
+    ]
+  },
+  "deep learning": {
+    "category": "technical",
+    "aliases": []
+  },
+  "neural networks": {
+    "category": "technical",
+    "aliases": [
+      "neural network"
+    ]
+  },
+  "nlp": {
+    "category": "technical",
+    "aliases": [
+      "natural language processing"
+    ]
+  },
+  "computer vision": {
+    "category": "technical",
+    "aliases": []
+  },
+  "generative ai": {
+    "category": "technical",
+    "aliases": [
+      "genai",
+      "gen ai"
+    ]
+  },
+  "python": {
+    "category": "technical",
+    "aliases": []
+  },
+  "tensorflow": {
+    "category": "technical",
+    "aliases": []
+  },
+  "pytorch": {
+    "category": "technical",
+    "aliases": []
+  },
+  "data analysis": {
+    "category": "technical",
+    "aliases": [
+      "data analytics"
+    ]
+  },
+  "predictive modeling": {
+    "category": "technical",
+    "aliases": []
+  },
+  "statistics": {
+    "category": "technical",
+    "aliases": []
+  },
+  "data visualization": {
+    "category": "technical",
+    "aliases": [
+      "data visualisation"
+    ]
+  },
+  "big data": {
+    "category": "technical",
+    "aliases": []
+  },
+  "business intelligence": {
+    "category": "technical",
+    "aliases": []
+  },
+  "sql": {
+    "category": "technical",
+    "aliases": []
+  },
+  "pandas": {
+    "category": "technical",
+    "aliases": []
+  },
+  "java": {
+    "category": "technical",
+    "aliases": []
+  },
+  "javascript": {
+    "category": "technical",
+    "aliases": [
+      "js",
+      "es6"
+    ]
+  },
+  "react": {
+    "category": "technical",
+    "aliases": [
+      "reactjs",
+      "react.js"
+    ]
+  },
+  "node.js": {
+    "category": "technical",
+    "aliases": [
+      "nodejs"
+    ]
+  },
+  "git": {
+    "category": "technical",
+    "aliases": []
+  },
+  "rest api": {
+    "category": "technical",
+    "aliases": [
+      "rest apis",
+      "restful api",
+      "restful apis"
+    ]
+  },
+  "aws": {
+    "category": "technical",
+    "aliases": [
+      "amazon web services"
+    ]
+  },
+  "docker": {
+    "category": "technical",
+    "aliases": []
+  },
+  "network security": {
+    "category": "technical",
+    "aliases": []
+  },
+  "penetration testing": {
+    "category": "technical",
+    "aliases": [
+      "pentesting",
+      "penetration test"
+    ]
+  },
+  "cryptography": {
+    "category": "technical",
+    "aliases": []
+  },
+  "firewall": {
+    "category": "technical",
+    "aliases": [
+      "firewalls"
+    ]
+  },
+  "incident response": {
+    "category": "technical",
+    "aliases": []
+  },
+  "compliance": {
+    "category": "technical",
+    "aliases": []
+  },
+  "linux": {
+    "category": "technical",
+    "aliases": []
+  },
+  "siem": {
+    "category": "technical",
+    "aliases": []
+  },
+  "azure": {
+    "category": "technical",
+    "aliases": []
+  },
+  "gcp": {
+    "category": "technical",
+    "aliases": [
+      "google cloud",
+      "google cloud platform"
+    ]
+  },
+  "kubernetes": {
+    "category": "technical",
+    "aliases": [
+      "k8s"
+    ]
+  },
+  "terraform": {
+    "category": "technical",
+    "aliases": []
+  },
+  "serverless": {
+    "category": "technical",
+    "aliases": []
+  },
+  "ci/cd": {
+    "category": "technical",
+    "aliases": [
+      "cicd",
+      "continuous integration"
+    ]
+  },
+  "jenkins": {
+    "category": "technical",
+    "aliases": []
+  },
+  "ansible": {
+    "category": "technical",
+    "aliases": []
+  },
+  "monitoring": {
+    "category": "technical",
+    "aliases": []
+  },
+  "logging": {
+    "category": "technical",
+    "aliases": []
+  },
+  "leadership": {
+    "category": "soft",
+    "aliases": []
+  },
+  "communication": {
+    "category": "soft",
+    "aliases": []
+  },
+  "teamwork": {
+    "category": "soft",
+    "aliases": [
+      "team work"
+    ]
+  },
+  "problem solving": {
+    "category": "soft",
+    "aliases": [
+      "problem-solving"
+    ]
+  },
+  "critical thinking": {
+    "category": "soft",
+    "aliases": []
+  },
+  "adaptability": {
+    "category": "soft",
+    "aliases": []
+  }
+}

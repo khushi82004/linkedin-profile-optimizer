@@ -1,0 +1,23 @@
+{
+  "industry": "DevOps",
+  "profile": {
+    "name": "Neha",
+    "headline": "DevOps Engineer",
+    "summary": "Automating releases with CI/CD.",
+    "skills": [
+      "Docker",
+      "K8s",
+      "Terraform"
+    ],
+    "experience": [
+      {
+        "title": "Intern",
+        "description": "Managed Jenkins pipelines and monitoring"
+      }
+    ],
+    "education": [
+      "BE Computer Engineering"
+    ],
+    "certifications": []
+  }
+}

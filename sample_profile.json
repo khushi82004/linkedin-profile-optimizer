@@ -1,0 +1,6 @@
+{"name": "John Doe", "headline": "Data Scientist | ML Engineer",
+ "summary": "Data Scientist working in machine learning. Skilled in Python, TensorFlow and data analysis.",
+ "skills": ["Python", "Machine Learning", "Data Analysis", "SQL"],
+ "experience": [{"title": "Data Scientist", "description": "Developed ML models for business intelligence"},
+                {"title": "ML Engineer", "description": "Built and deployed ML pipelines"}],
+ "education": ["MS in Computer Science"], "certifications": ["AWS Certified ML Specialty"]}

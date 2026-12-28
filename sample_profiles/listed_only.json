@@ -1,0 +1,18 @@
+{
+  "industry": "DevOps",
+  "profile": {
+    "name": "Om",
+    "headline": "DevOps Fresher",
+    "skills": [
+      "ci/cd",
+      "jenkins",
+      "git",
+      "ansible",
+      "terraform",
+      "monitoring",
+      "logging",
+      "docker",
+      "kubernetes"
+    ]
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "AI": [
+    "artificial intelligence",
+    "machine learning",
+    "deep learning",
+    "neural networks",
+    "nlp",
+    "computer vision",
+    "generative ai",
+    "python",
+    "tensorflow",
+    "pytorch"
+  ],
+  "Data Science": [
+    "data analysis",
+    "predictive modeling",
+    "statistics",
+    "data visualization",
+    "big data",
+    "business intelligence",
+    "python",
+    "sql",
+    "pandas",
+    "machine learning"
+  ],
+  "Software Development": [
+    "python",
+    "java",
+    "javascript",
+    "react",
+    "node.js",
+    "sql",
+    "git",
+    "rest api",
+    "aws",
+    "docker"
+  ],
+  "Cybersecurity": [
+    "network security",
+    "penetration testing",
+    "cryptography",
+    "firewall",
+    "incident response",
+    "compliance",
+    "linux",
+    "siem"
+  ],
+  "Cloud Computing": [
+    "aws",
+    "azure",
+    "gcp",
+    "kubernetes",
+    "docker",
+    "terraform",
+    "serverless",
+    "linux"
+  ],
+  "DevOps": [
+    "ci/cd",
+    "jenkins",
+    "git",
+    "ansible",
+    "terraform",
+    "monitoring",
+    "logging",
+    "docker",
+    "kubernetes"
+  ]
+}

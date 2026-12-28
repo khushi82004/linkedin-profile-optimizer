@@ -1,0 +1,23 @@
+{
+  "industry": "Data Science",
+  "profile": {
+    "name": "Asha",
+    "headline": "Data Analyst | Python, SQL",
+    "summary": "I do data analytics and data visualization.",
+    "skills": [
+      "Python",
+      "SQL",
+      "Pandas"
+    ],
+    "experience": [
+      {
+        "title": "Analyst",
+        "description": "Built ML models and cut report time by 30%"
+      }
+    ],
+    "education": [
+      "BE Computer Engineering"
+    ],
+    "certifications": []
+  }
+}

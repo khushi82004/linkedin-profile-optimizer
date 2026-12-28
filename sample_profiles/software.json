@@ -1,0 +1,23 @@
+{
+  "industry": "Software Development",
+  "profile": {
+    "name": "Ravi",
+    "headline": "Full Stack Developer",
+    "summary": "I build web apps with ReactJS and NodeJS.",
+    "skills": [
+      "JavaScript",
+      "Git",
+      "Pyhton"
+    ],
+    "experience": [
+      {
+        "title": "Developer",
+        "description": "Developed REST APIs and deployed them on AWS with Docker"
+      }
+    ],
+    "education": [
+      "BE Computer Engineering"
+    ],
+    "certifications": []
+  }
+}

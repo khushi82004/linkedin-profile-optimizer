@@ -1,0 +1,71 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LinkedIn Profile Optimizer</title>
+<style>
+:root{--ink:#14213d;--paper:#f3f5f4;--line:#d5dcd9;--blue:#1d4ed8;--proven:#176b43;--listed:#8a5200;--missing:#b3261e}
+*{box-sizing:border-box}body{margin:0;font:15px/1.6 "Segoe UI",system-ui,sans-serif;background:var(--paper);color:var(--ink)}
+header{padding:28px max(20px,calc(50% - 580px)) 18px;border-bottom:3px solid var(--ink);background:#fff}
+h1,h2{font-family:Georgia,serif;line-height:1.25}h1{margin:0;font-size:32px}header p{margin:4px 0 0}
+main{max-width:1200px;margin:auto;padding:24px 20px;display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:32px;align-items:start}
+section{min-width:0}section:last-child{background:#fff;border:1px solid var(--line);padding:28px}
+h2{margin:0 0 12px;font-size:21px}h3{margin:28px 0 8px;font-size:16px;border-bottom:1px solid var(--line);padding-bottom:4px}
+label{display:block;margin-top:14px;font-weight:600}
+input,textarea,select{width:100%;margin-top:4px;padding:9px 11px;font:inherit;font-weight:400;color:inherit;background:#fff;border:1px solid #9fada8;border-radius:4px}
+:focus-visible{outline:3px solid var(--blue);outline-offset:1px}
+button{margin-top:20px;padding:11px 22px;font:inherit;font-weight:600;border:0;border-radius:4px;background:var(--blue);color:#fff;cursor:pointer}
+.stats{display:flex;flex-wrap:wrap;gap:32px}.stats b{display:block;font:34px Georgia,serif}
+.row{display:grid;grid-template-columns:110px 1fr 60px;gap:8px;align-items:center}progress{width:100%;accent-color:var(--ink)}
+.tag{display:inline-block;border:1px solid var(--line);border-radius:3px;padding:2px 10px;margin:0 6px 6px 0}
+.skills{list-style:none;margin:10px 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:6px}
+.skills li{display:flex;justify-content:space-between;gap:8px;padding:5px 10px;border-left:4px solid;background:var(--paper)}
+.proven{border-color:var(--proven)}.listed{border-color:var(--listed)}.missing{border-color:var(--missing)}
+.proven span{color:var(--proven)}.listed span{color:var(--listed)}.missing span{color:var(--missing)}
+.error{color:var(--missing);font-weight:600}
+table{width:100%;border-collapse:collapse}th,td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line)}.scroll{overflow-x:auto}
+.complete{border-color:var(--proven)}.partial{border-color:var(--listed)}.empty{border-color:var(--missing)}
+.rec{border-left:4px solid var(--line);padding:4px 14px;margin-bottom:12px}.rec p{margin:2px 0}.rec span,small{color:#4a5a70}
+.High{border-color:var(--missing)}.Medium{border-color:var(--listed)}.Low{border-color:var(--proven)}
+.headline{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+.headline button{margin:0;padding:6px 14px}
+@media(max-width:860px){main{grid-template-columns:minmax(0,1fr)}section:last-child{padding:18px}}
+@media print{header,.input,button{display:none}body{background:#fff}main{display:block}}
+</style></head><body>
+<header><h1>LinkedIn Profile Optimizer</h1><p>Check your profile, find gaps and improve it for your target industry.</p></header>
+<main>
+<section class="input"><h2>Your profile</h2><form method="post">
+<label>Target industry<select name="industry">{% for i in industries %}<option {{'selected' if i==f.get('industry')}}>{{i}}</option>{% endfor %}</select></label>
+{% for key,label,rows in fields %}<label>{{label}}<textarea name="{{key}}" rows="{{rows}}">{{f.get(key,'')}}</textarea></label>{% endfor %}
+<button>Analyze profile</button></form></section>
+<section aria-live="polite">
+{% if error %}<p class="error">{{error}}</p>{% endif %}
+{% if r %}
+<h2>Report for {{r.name}} ({{r.industry}})</h2>
+<div class="stats"><div><b>{{r.score}}</b>Score / 100 ({{r.grade}})</div><div><b>{{r.completeness}}%</b>Complete</div><div><b>{{r.visibility}}</b>Visibility / 100</div></div>
+<h3>Skill match: {{r.skill_match.matched}} of {{r.skill_match.total}} {{r.industry}} skills ({{r.skill_match.percent}}%)</h3>
+<p>Proven: your summary, experience or certifications mention it. Listed: only in your headline or skills.</p>
+<ul class="skills">{% for x in r.skill_match.rows %}<li class="{{x.status}}">{{x.skill}} <span>{{x.status}}</span></li>{% endfor %}</ul>
+{% for typed,fix in r.skill_match.typos.items() %}<p>Check spelling: “{{typed}}”. Did you mean “{{fix}}”?</p>{% endfor %}
+<h3>Recommendations</h3>
+{% for x in r.recommendations %}<div class="rec {{x.priority}}"><b>{{x.section}}</b> <span>{{x.priority}} priority, +{{x.gain}} points</span><p>{{x.action}}<br><small>Example: {{x.example}}</small></p></div>
+{% else %}<p>No score gaps found.</p>{% endfor %}
+<h3>Headline suggestions</h3>
+{% for h in r.headlines %}<div class="headline"><div><small>{{h.style}}, {{h.length}}/220 characters</small><br>{{h.text}}</div><button type="button" data-text="{{h.text}}" onclick="copyText(this)">Copy</button></div>{% endfor %}
+<h3>Optimization tips</h3>
+<ul>{% for t in r.tips %}<li><b>{{t.section}}:</b> {{t.tip}}</li>{% else %}<li>Your writing passes these checks.</li>{% endfor %}</ul>
+<h3>Profile completeness</h3>
+<ul class="skills">{% for x in r.sections %}<li class="{{x.status}}">{{x.section}} <b>{{x.percent}}%</b></li>{% endfor %}</ul>
+<h3>Missing and unproven skills</h3>
+{% if r.skill_gaps %}<div class="scroll"><table><tr><th>Skill</th><th>Priority</th><th>Points to gain</th><th>What to do</th></tr>
+{% for g in r.skill_gaps %}<tr><td>{{g.skill}}</td><td>{{g.priority}}</td><td>{{g.gain}}</td><td>{{g.action}}</td></tr>{% endfor %}</table></div>
+{% else %}<p>Every {{r.industry}} skill is backed by your profile.</p>{% endif %}
+<h3>Score breakdown</h3>{% for b in r.breakdown %}<div class="row"><span>{{b.section}}</span><progress max="{{b.max}}" value="{{b.points}}"></progress><span>{{b.points}}/{{b.max}}</span></div>{% endfor %}
+<h3>Experience review</h3><ul>{% for e in r.extra.experience %}<li><b>{{e.title}}</b>: {{e.tips|join('; ') or 'passes these checks'}}</li>{% else %}<li>No experience added.</li>{% endfor %}</ul>
+<h3>Writing checks</h3><p>Skills with no supporting mention: {{r.extra.unproven_skills|join(', ') or 'none'}}<br>Vague buzzwords: {{r.extra.buzzwords|join(', ') or 'none'}}<br>Overused words: {{r.extra.repeated_words|join(', ') or 'none'}}</p>
+{% for title,items in [('Keywords found',r.keywords_found),('Missing keywords',r.missing_skills),('Soft skills to show',r.soft_skills_missing),('Extracted keywords',r.top_terms)] %}<h3>{{title}}</h3>{% for k in items %}<span class="tag">{{k}}</span>{% else %}None{% endfor %}{% endfor %}
+<h3>Summary draft</h3><p>{{r.summary_draft}}</p>
+{% if c %}<h3>Competitor comparison</h3>
+<div class="stats"><div><b>{{c.my_count}}/{{c.total}}</b>Your {{r.industry}} skills</div><div><b>{{c.their_count}}/{{c.total}}</b>Their skills</div><div><b>{{c.similarity}}%</b>Text similarity</div></div>
+{% for title,items in [('You both mention',c.shared),('Only they mention',c.they_have_you_dont),('Only you mention',c.you_have_they_dont),('Their main keywords',c.their_keywords)] %}<p><b>{{title}}:</b> {% for k in items %}<span class="tag">{{k}}</span>{% else %}None{% endfor %}</p>{% endfor %}{% endif %}
+<button type="button" onclick="print()">Save report as PDF</button>
+{% else %}<h2>Your report</h2><p>Fill in your profile and select Analyze profile.</p>{% endif %}
+</section></main><script>function copyText(b){navigator.clipboard.writeText(b.dataset.text).then(()=>b.textContent="Copied",()=>b.textContent="Copy failed")}</script>
+</body></html>

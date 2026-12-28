@@ -1,0 +1,19 @@
+{
+  "industry": "AI",
+  "profile": {
+    "name": "Kiran",
+    "headline": "Student",
+    "summary": "",
+    "skills": [],
+    "experience": [
+      {
+        "title": "Intern",
+        "description": "Helped the team"
+      }
+    ],
+    "education": [
+      "BE Computer Engineering"
+    ],
+    "certifications": []
+  }
+}
