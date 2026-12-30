@@ -45,3 +45,6 @@ A skill shown in experience, summary or certifications gets full credit; a liste
 
 ## Limitations
 Rule-based estimates, not LinkedIn metrics. No model is trained. English text only.
+
+## Live Demo
+[Open the Streamlit app](https://linkedin-profile-optimizer-dm4qupt8ag4evovzoiscyx.streamlit.app/)
