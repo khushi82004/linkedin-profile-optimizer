@@ -18,7 +18,7 @@ Requires Python 3.10 or newer.
     pip install -r requirements.txt
     python app.py
 
-Open http://127.0.0.1:5000.
+Open http:https://linkedin-profile-optimizer-dm4qupt8ag4evovzoiscyx.streamlit.app/.
 
 ## Other commands
     python main.py my_profile.json   # command line, writes report.json
